@@ -28,7 +28,7 @@ This project shows you how to build a fully interactive dashboard using **Python
 ## 🛠️ How to Run 
 
 **Watch the full tutorial on YouTube:**  
-🎥 YouTube videos: https://youtu.be/QNnys7S0tLc
+🎥 YouTube videos: https://youtu.be/OEKpbZpUIPg
 
 ☕ **Support the channel** :
 Buy Me a Coffee: https://buymeacoffee.com/datageekismyname
